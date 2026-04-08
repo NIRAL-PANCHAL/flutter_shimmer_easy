@@ -1,3 +1,7 @@
+## 1.0.1
+
+* Updated package links to the `NIRAL-PANCHAL/flutter_shimmer_easy` GitHub repository.
+
 ## 1.0.0
 
 * Introduced `ShimmerBox` with `ShimmerConfig` for clean, one-line shimmer usage.
